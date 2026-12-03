@@ -9,8 +9,8 @@
 
 **Author:** SAMUELSON G
 
-[![Hugging Face](https://img.shields.io/badge/4D%20Studio%20v4.2%20Pro%20Full-%2EA44F.svg?style=plastic&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/Samuelson77/4d-studio-pro)
-[![Hugging Face](https://img.shields.io/badge/4D%20Studio%20v4.2%20Pro-%2EA44F.svg?style=plastic&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/Samuelson77/unified-4d-cad-bim-fea-studio)
+[![Hugging Face](https://img.shields.io/badge/4D%20Studio%20v4.2%20Pro%20Full-%232EA44F.svg?style=plastic&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/Samuelson77/4d-studio-pro)
+[![Hugging Face](https://img.shields.io/badge/4D%20Studio%20v4.2%20Pro-%232EA44F.svg?style=plastic&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/Samuelson77/unified-4d-cad-bim-fea-studio)
 
 ---
 
