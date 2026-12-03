@@ -7,6 +7,11 @@
 
 **4D Studio v4.2 Pro** is a single-file, browser-executable 4D computer-aided design (CAD), building information modeling (BIM), and finite element engineering (CAE) workstation. Engineered for direct deployment on **GitHub Pages** and offline desktop execution, it unifies three historically separated four-dimensional engineering paradigms within a zero-overlap interface and a single-pass hardware graphics pipeline.
 
+**Author:** SAMUELSON G
+
+[![Hugging Face](https://img.shields.io/badge/4D%20Studio%20v4.2%20Pro-%FF0000.svg?style=plastic&logo=huggingface&logoColor=white)](https://huggingface.co/spaces/Samuelson77/4d-studio-pro)
+[![Hugging Face](https://img.shields.io/badge/4D%20Studio%20v4.2%20Pro-%FF0000.svg?style=plastic&logo=huggingface&logoColor=white)](https://huggingface.co/spaces/Samuelson77/unified-4d-cad-bim-fea-studio)
+
 ---
 
 ## Active Project Objective
